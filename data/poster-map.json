@@ -5034,11 +5034,11 @@
   "prev": "data/posters/v2/ea2bbaf8cf7d.webp"
  },
  "matha-law-vqstm": {
-  "at": 1795379311409,
-  "tries": 3,
+  "at": 1796190533446,
+  "tries": 4,
   "status": "unmatched",
   "note": "no Turkish-name match for matha-law-vqstm",
-  "next": 1795984109173
+  "next": 1796795329075
  },
  "maral-kqvsm": {
   "at": 1794446033355,
@@ -5097,11 +5097,11 @@
   "prev": "data/posters/v2/90242df34728.webp"
  },
  "mavi-ve-ask-kqvrs": {
-  "at": 1795379313233,
-  "tries": 3,
+  "at": 1796190535142,
+  "tries": 4,
   "status": "unmatched",
   "note": "no Turkish-name match for mavi-ve-ask-kqvrs",
-  "next": 1795984109173
+  "next": 1796795329075
  },
  "evli-ve-ofkeli-kvstm": {
   "at": 1794445325552,
@@ -5122,11 +5122,11 @@
   "prev": "data/posters/v2/559b82cc1f25.webp"
  },
  "ruya-gibi-purel": {
-  "at": 1795379315078,
-  "tries": 3,
+  "at": 1796190536858,
+  "tries": 4,
   "status": "unmatched",
   "note": "no Turkish-name match for ruya-gibi-purel",
-  "next": 1795984109173
+  "next": 1796795329075
  },
  "mehmed-vqsmr": {
   "at": 1794446038417,
@@ -5136,11 +5136,11 @@
   "note": "partial ambiguous: Mehmed: Fetihler Sultanı | Mehmed Bir Cihan Fatihi"
  },
  "marashli-hqfns": {
-  "at": 1795379316002,
-  "tries": 3,
+  "at": 1796190537711,
+  "tries": 4,
   "status": "unmatched",
   "note": "no Turkish-name match for marashli-hqfns",
-  "next": 1795984109173
+  "next": 1796795329075
  },
  "meryem-lqvts": {
   "at": 1794445331529,
@@ -5197,11 +5197,11 @@
   "prev": "data/posters/v2/be50041d56c3.webp"
  },
  "emirin-yolu-kqvts": {
-  "at": 1795379317856,
-  "tries": 3,
+  "at": 1796190539419,
+  "tries": 4,
   "status": "unmatched",
   "note": "no Turkish-name match for emirin-yolu-kqvts",
-  "next": 1795984109173
+  "next": 1796795329075
  },
  "bas-belasi-hqtmv": {
   "at": 1794445337569,
@@ -5783,5 +5783,50 @@
   "status": "matched",
   "path": "data/posters/v3/5fd7938e5f89.webp",
   "prev": "data/posters/v2/5fd7938e5f89.webp"
+ },
+ "khaen-kvnts": {
+  "at": 1796190529076,
+  "tries": 1,
+  "status": "unmatched",
+  "note": "no Turkish-name match for khaen-kvnts",
+  "next": 1796795329075
+ },
+ "afili-ask-nqvhd": {
+  "at": 1796190531149,
+  "tries": 1,
+  "q": "afili ask",
+  "conf": "high",
+  "src": "tmdb",
+  "ref": "89671",
+  "name": "Afili Aşk",
+  "premiered": "2019",
+  "url": "https://image.tmdb.org/t/p/w780/2zlMdUJn7kbKREmQSzMY41XvBoZ.jpg",
+  "w": 780,
+  "h": 1170,
+  "sharp": 66.93,
+  "ent": 5.91,
+  "score": 0.869,
+  "status": "matched",
+  "path": "data/posters/v3/8d132acbdb3d.webp",
+  "prev": "data/posters/v2/8d132acbdb3d.webp"
+ },
+ "susuz-yaz": {
+  "at": 1796190532411,
+  "tries": 1,
+  "q": "susuz yaz",
+  "conf": "high",
+  "src": "tmdb",
+  "ref": "340591",
+  "name": "Susuz Yaz",
+  "premiered": "2026",
+  "url": "https://image.tmdb.org/t/p/w780/6CVXeusEugERaytHpoV2ffgcnHO.jpg",
+  "w": 780,
+  "h": 1032,
+  "sharp": 71.26,
+  "ent": 7.76,
+  "score": 0.842,
+  "status": "matched",
+  "path": "data/posters/v3/a693ca6b3703.webp",
+  "prev": "data/posters/v2/a693ca6b3703.webp"
  }
 }
