@@ -5828,5 +5828,24 @@
   "status": "matched",
   "path": "data/posters/v3/a693ca6b3703.webp",
   "prev": "data/posters/v2/a693ca6b3703.webp"
+ },
+ "karakuyu": {
+  "at": 1797550709936,
+  "tries": 1,
+  "q": "karakuyu",
+  "conf": "high",
+  "src": "tmdb",
+  "ref": "340693",
+  "name": "Karakuyu",
+  "premiered": "2026",
+  "url": "https://image.tmdb.org/t/p/w780/bH5jjLmWj0fr1whP7RN6Pw3stiA.jpg",
+  "w": 780,
+  "h": 1169,
+  "sharp": 66.57,
+  "ent": 7.17,
+  "score": 0.894,
+  "status": "matched",
+  "path": "data/posters/v3/0175156e61ac.webp",
+  "prev": "data/posters/v2/0175156e61ac.webp"
  }
 }
