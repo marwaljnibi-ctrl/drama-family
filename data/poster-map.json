@@ -5847,5 +5847,24 @@
   "status": "matched",
   "path": "data/posters/v3/0175156e61ac.webp",
   "prev": "data/posters/v2/0175156e61ac.webp"
+ },
+ "gunesli-gunler": {
+  "at": 1797809688686,
+  "tries": 1,
+  "q": "gunesli gunler",
+  "conf": "high",
+  "src": "tmdb",
+  "ref": "345187",
+  "name": "Güneşli Günler",
+  "premiered": "2026",
+  "url": "https://image.tmdb.org/t/p/w780/zi6tWSAFXhrcEaFRZ5IhrwAqguc.jpg",
+  "w": 780,
+  "h": 1040,
+  "sharp": 64.83,
+  "ent": 7.62,
+  "score": 0.846,
+  "status": "matched",
+  "path": "data/posters/v3/072d41fff463.webp",
+  "prev": "data/posters/v2/072d41fff463.webp"
  }
 }
