@@ -1,0 +1,155 @@
+{
+ "updated": "2026-12-22T21:23:47.278Z",
+ "count": 13,
+ "items": {
+  "kizilelma-vsrqm": {
+   "id": "kizilelma-vsrqm",
+   "status": "review",
+   "note": "identity confirmed (Kızılelma) but no real 2:3 poster found in TVmaze/TMDB (best ratio 0.75) — placeholder until one exists",
+   "tries": 2,
+   "since": 1794482256198,
+   "next": 1795730821716,
+   "tr": null,
+   "candidates": []
+  },
+  "yazin-hikayesi-vqstm": {
+   "id": "yazin-hikayesi-vqstm",
+   "status": "unmatched",
+   "note": "no candidates",
+   "tries": 5,
+   "since": 1794500149647,
+   "next": 1797112465922,
+   "tr": null,
+   "candidates": []
+  },
+  "bir-gece-masali-qared": {
+   "id": "bir-gece-masali-qared",
+   "status": "review",
+   "note": "identity confirmed (Bir Gece Masalı) but no real 2:3 poster found in TVmaze/TMDB (best ratio 0.78) — placeholder until one exists",
+   "tries": 2,
+   "since": 1794453430683,
+   "next": 1795730821716,
+   "tr": null,
+   "candidates": []
+  },
+  "yeni-hayat-vqsmn": {
+   "id": "yeni-hayat-vqsmn",
+   "status": "review",
+   "note": "identity confirmed (Yeni Hayat) but no real 2:3 poster found in TVmaze/TMDB (best ratio 0.72) — placeholder until one exists",
+   "tries": 2,
+   "since": 1794445173348,
+   "next": 1795730821716,
+   "tr": null,
+   "candidates": []
+  },
+  "benim-hayatim-vqmts": {
+   "id": "benim-hayatim-vqmts",
+   "status": "review",
+   "note": "identity confirmed (Benim Hayatım) but no real 2:3 poster found in TVmaze/TMDB (best ratio 0.8) — placeholder until one exists",
+   "tries": 2,
+   "since": 1794445178044,
+   "next": 1795730821716,
+   "tr": null,
+   "candidates": []
+  },
+  "ask-ve-gurur-kqvms": {
+   "id": "ask-ve-gurur-kqvms",
+   "status": "review",
+   "note": "identity confirmed (Aşk ve Gurur) but no real 2:3 poster found in TVmaze/TMDB (best ratio 0.89) — placeholder until one exists",
+   "tries": 2,
+   "since": 1794445987973,
+   "next": 1795730821716,
+   "tr": null,
+   "candidates": []
+  },
+  "evli-cgowr": {
+   "id": "evli-cgowr",
+   "status": "review",
+   "note": "score 0.5 < 4",
+   "tries": 5,
+   "since": 1794500153767,
+   "next": 1797112471151,
+   "tr": null,
+   "candidates": [
+    {
+     "name": "Yeni Evli",
+     "ref": "228309",
+     "year": 2007,
+     "score": 0.5
+    },
+    {
+     "name": "Evli ve Öfkeli",
+     "ref": "84838",
+     "year": 2015,
+     "score": 0.5
+    },
+    {
+     "name": "Evli ve Çocuklu",
+     "ref": "207944",
+     "year": 2004,
+     "score": 0.5
+    }
+   ]
+  },
+  "aglama-anne-vstqr": {
+   "id": "aglama-anne-vstqr",
+   "status": "review",
+   "note": "identity confirmed (Ağlama Anne) but no real 2:3 poster found in TVmaze/TMDB (best ratio 0.59) — placeholder until one exists",
+   "tries": 2,
+   "since": 1794445301566,
+   "next": 1795730821716,
+   "tr": null,
+   "candidates": []
+  },
+  "emirin-yolu-kqvts": {
+   "id": "emirin-yolu-kqvts",
+   "status": "unmatched",
+   "note": "no candidates",
+   "tries": 5,
+   "since": 1794500158938,
+   "next": 1797112503564,
+   "tr": null,
+   "candidates": []
+  },
+  "kizlarim-icin-hqtmv": {
+   "id": "kizlarim-icin-hqtmv",
+   "status": "review",
+   "note": "identity confirmed (Kızlarım İçin) but no real 2:3 poster found in TVmaze/TMDB (best ratio 0.83) — placeholder until one exists",
+   "tries": 2,
+   "since": 1794446045335,
+   "next": 1795730821716,
+   "tr": null,
+   "candidates": []
+  },
+  "khaen-kvnts": {
+   "id": "khaen-kvnts",
+   "status": "unmatched",
+   "note": "no Turkish-name match for khaen-kvnts",
+   "tries": 3,
+   "since": 1797465920037,
+   "next": 1798070720037,
+   "tr": null,
+   "candidates": []
+  },
+  "susuz-yaz": {
+   "id": "susuz-yaz",
+   "status": "review",
+   "note": "no real 2:3 poster yet — placeholder",
+   "tries": 1,
+   "since": 1796190532411,
+   "next": 1799184226835,
+   "tr": null,
+   "candidates": []
+  },
+  "gunesli-gunler": {
+   "id": "gunesli-gunler",
+   "status": "review",
+   "note": "no real 2:3 poster yet — placeholder",
+   "tries": 1,
+   "since": 1797809688686,
+   "next": 1799184226835,
+   "tr": null,
+   "candidates": []
+  }
+ }
+}
