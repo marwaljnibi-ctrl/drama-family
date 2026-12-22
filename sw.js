@@ -1,4 +1,4 @@
-const V = 'df-v39';
+const V = 'df-v40';
 const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'db.js', 'source.js', 'components.js', 'store.js', 'home.js', 'recommend.js', 'search.js', 'bridge.js', 'servers.js', 'guards.js', 'alerts.js', 'auth.js', 'sync.js', 'manifest.webmanifest', 'icons/icon-192.png?v=2', 'icons/dizi-wordmark.svg', 'icons/dizi-icon.svg?v=2', 'icons/icon-512.png?v=2', 'icons/icon-180.png?v=2', 'icons/icon-167.png?v=2', 'icons/icon-152.png?v=2', 'icons/icon-32.png?v=2'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((k) => Promise.all(k.filter((x) => x !== V && x !== 'df-img').map((x) => caches.delete(x)))).then(() => self.clients.claim())); });

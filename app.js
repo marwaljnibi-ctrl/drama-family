@@ -262,7 +262,7 @@ async function vWatch(showId, epId) {
     <div id="msg"></div>
     <div id="nx"></div>
     <div class="actions">${next ? `<a style="flex:1" href="#/watch/${encodeURIComponent(showId)}/${encodeURIComponent(next.id)}"><button style="width:100%">الحلقة التالية (${esc(next.n)})</button></a>` : ''}<a style="flex:1" href="#/show/${encodeURIComponent(showId)}"><button style="width:100%">كل الحلقات</button></a></div>
-    <div class="actions"><button id="wa" class="favbtn">${BELL}<span>تنبيه واتساب</span></button></div>`;
+    <div class="actions"><button id="fav" class="favbtn">${HEART}<span>أضف للمفضلة</span></button><button id="wa" class="favbtn">${BELL}<span>تنبيه واتساب</span></button></div>`;
   const pl = $('#pl'), srv = $('#srv'), act = $('#act'), msg = $('#msg'), nxEl = $('#nx');
   // اقتراح «الحلقة التالية»: عند اقتراب النهاية فقط، مرة واحدة لكل حلقة في الجلسة، ولا يشغّل شيئًا تلقائيًا. لا يظهر إن كانت المدة غير معروفة أو لا توجد حلقة تالية.
   const NXK = 'df-nx|' + key; let nxShown = false; try { nxShown = sessionStorage.getItem(NXK) === '1'; } catch {}
@@ -273,6 +273,9 @@ async function vWatch(showId, epId) {
     nxEl.querySelector('.nx-x').onclick = () => { nxEl.innerHTML = ''; };
   };
   bindShowAlert($('#wa'), showId, show.title);
+  const favB = $('#fav'), paintFav = (on) => { favB.classList.toggle('on', on); favB.querySelector('span').textContent = on ? 'في المفضلة' : 'أضف للمفضلة'; };
+  favs.has(showId).then(paintFav);
+  favB.onclick = async () => { paintFav(await favs.toggle(showId)); pop(favB); };
   const setDone = async (done) => { await progress.save(showId, ep, { done, ...(done ? {} : { time: 0 }) }, { force: true }); toast(done ? 'تم وضع علامة ✓' : 'أُعيدت الحلقة للبداية'); route(); };
   if (!p0) await progress.save(showId, ep, { done: false });
   if (stale()) return;
