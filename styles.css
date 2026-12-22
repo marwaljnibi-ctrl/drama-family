@@ -229,3 +229,10 @@ button.danger{background:var(--accent-fill);color:#fff}
 .nx .nx-x{min-width:44px;min-height:44px;background:none;color:var(--text-3)}
 @keyframes nxin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.nx{animation:none}}
+
+/* شريط التنقل: كبسولة واحدة عائمة (نمط Netflix) بدل مربع لكل أيقونة */
+#tabs{position:fixed;inset-inline:14px;bottom:calc(6px + env(safe-area-inset-bottom));max-width:520px;margin-inline:auto;padding:5px;gap:2px;border-radius:999px;background:rgba(30,30,34,.74);box-shadow:0 10px 30px rgba(0,0,0,.5),inset 0 0 0 .5px rgba(255,255,255,.14)}
+#tabs a{min-height:52px;padding:4px 0;border-radius:999px}
+#tabs a svg,#tabs a.on svg{width:24px;height:24px;padding:0;border-radius:0;background:none;box-shadow:none}
+#tabs a.on{background:rgba(255,255,255,.11)}
+#view::after{content:'';display:block;height:calc(78px + env(safe-area-inset-bottom))}
