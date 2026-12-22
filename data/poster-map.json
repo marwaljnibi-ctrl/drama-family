@@ -1257,37 +1257,22 @@
   }
  },
  "kizilelma-vsrqm": {
-  "at": 1794482256198,
-  "tries": 2,
-  "q": "kizilelma",
-  "conf": "high",
+  "at": 1797974917066,
+  "tries": 3,
+  "conf": "identity",
   "src": "tmdb",
   "ref": "216964",
   "name": "Kızılelma",
-  "premiered": "2014",
-  "url": "https://image.tmdb.org/t/p/w780/uoMjYLfeKfLxa8E5DCt3GAAeaT7.jpg",
-  "w": 780,
-  "h": 1040,
-  "sharp": 77.47,
-  "ent": 7.17,
-  "score": 0.839,
+  "premiered": 2014,
+  "idscore": 4.8,
+  "evidence": [
+   "latin-exact:slug",
+   "year-ok",
+   "eps:28~19"
+  ],
   "status": "review",
-  "path": "data/posters/v3/1f9053d7dcdb.webp",
-  "prev": "data/posters/v2/1f9053d7dcdb.webp",
-  "bg": null,
-  "rerated": 1794500088532,
-  "xref": 1794520352834,
-  "xrefNote": "no 2:3 poster on tmdb:216964",
-  "note": "identity confirmed (Kızılelma) but no real 2:3 poster found in TVmaze/TMDB (best ratio 0.75) — placeholder until one exists",
-  "next": 1795730821716,
-  "was": {
-   "src": "tmdb",
-   "ref": "216964",
-   "url": "https://image.tmdb.org/t/p/w780/uoMjYLfeKfLxa8E5DCt3GAAeaT7.jpg",
-   "w": 780,
-   "h": 1040,
-   "path": "data/posters/v3/1f9053d7dcdb.webp"
-  }
+  "note": "identity confirmed (Kızılelma) but best poster is not 2:3 (ratio 0.75) — placeholder until a real 2:3 poster exists",
+  "next": 1798579717059
  },
  "kara-dut-vqrsm": {
   "at": 1794482257463,
@@ -5280,12 +5265,12 @@
   "prevSrc": "tvmaze:64017"
  },
  "yazin-hikayesi-vqstm": {
-  "at": 1794520461791,
-  "tries": 5,
+  "at": 1797974925476,
+  "tries": 6,
   "status": "unmatched",
   "note": "no candidates",
   "cands": [],
-  "next": 1797112465922
+  "next": 1800566917059
  },
  "bir-aile-hikayesi-vqstm": {
   "at": 1794445163811,
@@ -5311,37 +5296,32 @@
   }
  },
  "bir-gece-masali-qared": {
-  "at": 1794453430683,
-  "tries": 2,
-  "q": "bir gece masali",
-  "conf": "high",
-  "src": "tvmaze",
-  "ref": "79045",
+  "at": 1797974930680,
+  "tries": 3,
+  "conf": "identity",
+  "src": "tmdb",
+  "ref": "261918",
   "name": "Bir Gece Masalı",
-  "premiered": "2024",
-  "url": "https://static.tvmaze.com/uploads/images/original_untouched/532/1330117.jpg",
-  "w": 1253,
-  "h": 1600,
-  "sharp": 66.29,
-  "ent": 7.79,
-  "score": 0.923,
-  "status": "review",
+  "premiered": 2024,
+  "idscore": 14,
+  "evidence": [
+   "ar-exact",
+   "wikidata-ar-exact",
+   "wikidata-id-agrees",
+   "latin-exact:slug",
+   "year-ok",
+   "eps:35~35"
+  ],
+  "status": "matched",
+  "url": "https://image.tmdb.org/t/p/w780/A7rMxKJbTUSpwTXsZXwCW1EZ6ag.jpg",
+  "lang": null,
+  "w": 780,
+  "h": 1170,
+  "sharp": 65.86,
+  "ent": 7.74,
+  "score": 0.901,
   "path": "data/posters/v3/17aa7d8e62f3.webp",
-  "prev": "data/posters/v2/17aa7d8e62f3.webp",
-  "bg": null,
-  "rerated": 1794500117847,
-  "xref": 1794520407769,
-  "xrefNote": "no tmdb hit",
-  "note": "identity confirmed (Bir Gece Masalı) but no real 2:3 poster found in TVmaze/TMDB (best ratio 0.78) — placeholder until one exists",
-  "next": 1795730821716,
-  "was": {
-   "src": "tvmaze",
-   "ref": "79045",
-   "url": "https://static.tvmaze.com/uploads/images/original_untouched/532/1330117.jpg",
-   "w": 1253,
-   "h": 1600,
-   "path": "data/posters/v3/17aa7d8e62f3.webp"
-  }
+  "prev": "data/posters/v2/17aa7d8e62f3.webp"
  },
  "gul-masali-hqvtn": {
   "at": 1794445165871,
@@ -5504,36 +5484,32 @@
   "bg": null
  },
  "yeni-hayat-vqsmn": {
-  "at": 1794445173348,
-  "tries": 2,
-  "q": "yeni hayat",
-  "src": "tvmaze",
-  "ref": "46630",
+  "at": 1797974946216,
+  "tries": 3,
+  "conf": "identity",
+  "src": "tmdb",
+  "ref": "50532",
   "name": "Yeni Hayat",
-  "premiered": "2020",
-  "url": "https://static.tvmaze.com/uploads/images/original_untouched/451/1128730.jpg",
-  "w": 1071,
-  "h": 1481,
-  "sharp": 74.43,
-  "ent": 7.78,
-  "score": 0.963,
-  "status": "review",
+  "premiered": 2020,
+  "idscore": 14,
+  "evidence": [
+   "ar-exact",
+   "wikidata-ar-exact",
+   "wikidata-id-agrees",
+   "latin-exact:slug",
+   "year-ok",
+   "eps:9~9"
+  ],
+  "status": "matched",
+  "url": "https://image.tmdb.org/t/p/w780/6b9vjHEXGWQkYIqR6PALpKmya9n.jpg",
+  "lang": "tr",
+  "w": 780,
+  "h": 1170,
+  "sharp": 80.49,
+  "ent": 7.14,
+  "score": 0.894,
   "path": "data/posters/v3/cebf2ae76708.webp",
-  "prev": "data/posters/v2/cebf2ae76708.webp",
-  "bg": null,
-  "rerated": 1794500120829,
-  "xref": 1794520411475,
-  "xrefNote": "2:3 found but lower quality",
-  "note": "identity confirmed (Yeni Hayat) but no real 2:3 poster found in TVmaze/TMDB (best ratio 0.72) — placeholder until one exists",
-  "next": 1795730821716,
-  "was": {
-   "src": "tvmaze",
-   "ref": "46630",
-   "url": "https://static.tvmaze.com/uploads/images/original_untouched/451/1128730.jpg",
-   "w": 1071,
-   "h": 1481,
-   "path": "data/posters/v3/cebf2ae76708.webp"
-  }
+  "prev": "data/posters/v2/cebf2ae76708.webp"
  },
  "hayati-alraeaah-dvmqt": {
   "at": 1794482380166,
@@ -5556,36 +5532,30 @@
   "bg": null
  },
  "benim-hayatim-vqmts": {
-  "at": 1794445178044,
-  "tries": 2,
-  "q": "benim hayatim",
-  "src": "tvmaze",
-  "ref": "58661",
+  "at": 1797974954039,
+  "tries": 3,
+  "conf": "identity",
+  "src": "tmdb",
+  "ref": "137659",
   "name": "Benim Hayatım",
-  "premiered": "2021",
-  "url": "https://static.tvmaze.com/uploads/images/original_untouched/370/926685.jpg",
-  "w": 479,
-  "h": 600,
-  "sharp": 76.72,
-  "ent": 7.65,
-  "score": 0.678,
-  "status": "review",
+  "premiered": 2021,
+  "idscore": 10,
+  "evidence": [
+   "ar-exact",
+   "latin-exact:slug",
+   "year-ok",
+   "eps:6~6"
+  ],
+  "status": "matched",
+  "url": "https://image.tmdb.org/t/p/w780/aqLZKo0kdGUy8BSaWPdSoHgf62L.jpg",
+  "lang": "tr",
+  "w": 780,
+  "h": 1170,
+  "sharp": 80.83,
+  "ent": 7.72,
+  "score": 0.901,
   "path": "data/posters/v3/138fa4085d43.webp",
-  "prev": "data/posters/v2/138fa4085d43.webp",
-  "bg": null,
-  "rerated": 1794500121311,
-  "xref": 1794520411887,
-  "xrefNote": "not turkish",
-  "note": "identity confirmed (Benim Hayatım) but no real 2:3 poster found in TVmaze/TMDB (best ratio 0.8) — placeholder until one exists",
-  "next": 1795730821716,
-  "was": {
-   "src": "tvmaze",
-   "ref": "58661",
-   "url": "https://static.tvmaze.com/uploads/images/original_untouched/370/926685.jpg",
-   "w": 479,
-   "h": 600,
-   "path": "data/posters/v3/138fa4085d43.webp"
-  }
+  "prev": "data/posters/v2/138fa4085d43.webp"
  },
  "gunesin-dogdugu-yer": {
   "at": 1794445179319,
@@ -6649,45 +6619,27 @@
   }
  },
  "ask-ve-gurur-kqvms": {
-  "at": 1794445987973,
-  "tries": 2,
-  "q": "ask ve gurur",
-  "note": "identity confirmed (Aşk ve Gurur) but no real 2:3 poster found in TVmaze/TMDB (best ratio 0.89) — placeholder until one exists",
-  "conf": "medium",
-  "src": "tvmaze",
-  "ref": "54930",
+  "at": 1797974965836,
+  "tries": 3,
+  "conf": "identity",
+  "src": "tmdb",
+  "ref": "49919",
   "name": "Aşk ve Gurur",
-  "premiered": "2017",
-  "url": "https://static.tvmaze.com/uploads/images/original_untouched/344/861209.jpg",
-  "w": 340,
-  "h": 384,
-  "sharp": 71.23,
-  "ent": 7.52,
-  "score": 0.603,
+  "premiered": 2017,
+  "idscore": 6.3,
+  "evidence": [
+   "wikidata-id-agrees",
+   "latin-exact:slug",
+   "year-ok",
+   "eps:6~5"
+  ],
   "status": "review",
-  "path": "data/posters/v3/872109dfb28c.webp",
-  "prev": "data/posters/v2/872109dfb28c.webp",
-  "bg": {
-   "path": "data/posters/v4/872109dfb28c.webp",
-   "w": 1000,
-   "url": "https://static.tvmaze.com/uploads/images/original_untouched/412/1031829.jpg"
-  },
-  "rerated": 1794500129665,
-  "xref": 1794520423036,
-  "xrefNote": "no 2:3 poster on tmdb:49919",
-  "next": 1795730821716,
-  "was": {
-   "src": "tvmaze",
-   "ref": "54930",
-   "url": "https://static.tvmaze.com/uploads/images/original_untouched/344/861209.jpg",
-   "w": 340,
-   "h": 384,
-   "path": "data/posters/v3/872109dfb28c.webp"
-  }
+  "note": "identity confirmed (Aşk ve Gurur) but best poster is not 2:3 (ratio 0.56) — placeholder until a real 2:3 poster exists",
+  "next": 1798579717059
  },
  "evli-cgowr": {
-  "at": 1794520465925,
-  "tries": 5,
+  "at": 1797975007670,
+  "tries": 6,
   "status": "review",
   "note": "score 0.5 < 4",
   "cands": [
@@ -6703,16 +6655,6 @@
    },
    {
     "src": "tmdb",
-    "ref": "84838",
-    "name": "Evli ve Öfkeli",
-    "premiered": 2015,
-    "score": 0.5,
-    "evidence": [
-     "year-ok"
-    ]
-   },
-   {
-    "src": "tmdb",
     "ref": "207944",
     "name": "Evli ve Çocuklu",
     "premiered": 2004,
@@ -6720,9 +6662,19 @@
     "evidence": [
      "year-ok"
     ]
+   },
+   {
+    "src": "tmdb",
+    "ref": "84838",
+    "name": "Evli ve Öfkeli",
+    "premiered": 2015,
+    "score": 0.5,
+    "evidence": [
+     "year-ok"
+    ]
    }
   ],
-  "next": 1797112471151
+  "next": 1800566917059
  },
  "karisik-hgqnt": {
   "at": 1794445991861,
@@ -7555,36 +7507,22 @@
   "bg": null
  },
  "aglama-anne-vstqr": {
-  "at": 1794445301566,
-  "tries": 2,
-  "q": "aglama anne",
-  "src": "tvmaze",
-  "ref": "38973",
+  "at": 1797975014664,
+  "tries": 3,
+  "conf": "identity",
+  "src": "tmdb",
+  "ref": "82941",
   "name": "Ağlama Anne",
-  "premiered": "2018",
-  "url": "https://static.tvmaze.com/uploads/images/original_untouched/170/426066.jpg",
-  "w": 640,
-  "h": 1094,
-  "sharp": 84.18,
-  "ent": 7.85,
-  "score": 0.783,
+  "premiered": 2018,
+  "idscore": 6,
+  "evidence": [
+   "latin-exact:slug",
+   "year-ok",
+   "eps:13~13"
+  ],
   "status": "review",
-  "path": "data/posters/v3/56a16cbda32c.webp",
-  "prev": "data/posters/v2/56a16cbda32c.webp",
-  "bg": null,
-  "rerated": 1794500139182,
-  "xref": 1794520433726,
-  "xrefNote": "no 2:3 poster on tmdb:82941",
-  "note": "identity confirmed (Ağlama Anne) but no real 2:3 poster found in TVmaze/TMDB (best ratio 0.59) — placeholder until one exists",
-  "next": 1795730821716,
-  "was": {
-   "src": "tvmaze",
-   "ref": "38973",
-   "url": "https://static.tvmaze.com/uploads/images/original_untouched/170/426066.jpg",
-   "w": 640,
-   "h": 1094,
-   "path": "data/posters/v3/56a16cbda32c.webp"
-  }
+  "note": "identity confirmed (Ağlama Anne) but best poster is not 2:3 (ratio 0.58) — placeholder until a real 2:3 poster exists",
+  "next": 1798579717059
  },
  "elimi-birakma-kqvhs": {
   "at": 1794445302979,

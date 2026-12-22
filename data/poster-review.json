@@ -1,74 +1,44 @@
 {
- "updated": "2026-12-22T21:23:47.278Z",
- "count": 13,
+ "updated": "2026-12-22T21:31:06.736Z",
+ "count": 10,
  "items": {
   "kizilelma-vsrqm": {
    "id": "kizilelma-vsrqm",
    "status": "review",
-   "note": "identity confirmed (Kızılelma) but no real 2:3 poster found in TVmaze/TMDB (best ratio 0.75) — placeholder until one exists",
-   "tries": 2,
+   "note": "identity confirmed (Kızılelma) but best poster is not 2:3 (ratio 0.75) — placeholder until a real 2:3 poster exists",
+   "tries": 3,
    "since": 1794482256198,
-   "next": 1795730821716,
-   "tr": null,
+   "next": 1798579717059,
+   "tr": "Kızılelma",
    "candidates": []
   },
   "yazin-hikayesi-vqstm": {
    "id": "yazin-hikayesi-vqstm",
    "status": "unmatched",
    "note": "no candidates",
-   "tries": 5,
+   "tries": 6,
    "since": 1794500149647,
-   "next": 1797112465922,
-   "tr": null,
-   "candidates": []
-  },
-  "bir-gece-masali-qared": {
-   "id": "bir-gece-masali-qared",
-   "status": "review",
-   "note": "identity confirmed (Bir Gece Masalı) but no real 2:3 poster found in TVmaze/TMDB (best ratio 0.78) — placeholder until one exists",
-   "tries": 2,
-   "since": 1794453430683,
-   "next": 1795730821716,
-   "tr": null,
-   "candidates": []
-  },
-  "yeni-hayat-vqsmn": {
-   "id": "yeni-hayat-vqsmn",
-   "status": "review",
-   "note": "identity confirmed (Yeni Hayat) but no real 2:3 poster found in TVmaze/TMDB (best ratio 0.72) — placeholder until one exists",
-   "tries": 2,
-   "since": 1794445173348,
-   "next": 1795730821716,
-   "tr": null,
-   "candidates": []
-  },
-  "benim-hayatim-vqmts": {
-   "id": "benim-hayatim-vqmts",
-   "status": "review",
-   "note": "identity confirmed (Benim Hayatım) but no real 2:3 poster found in TVmaze/TMDB (best ratio 0.8) — placeholder until one exists",
-   "tries": 2,
-   "since": 1794445178044,
-   "next": 1795730821716,
+   "next": 1800566917059,
    "tr": null,
    "candidates": []
   },
   "ask-ve-gurur-kqvms": {
    "id": "ask-ve-gurur-kqvms",
    "status": "review",
-   "note": "identity confirmed (Aşk ve Gurur) but no real 2:3 poster found in TVmaze/TMDB (best ratio 0.89) — placeholder until one exists",
-   "tries": 2,
+   "note": "identity confirmed (Aşk ve Gurur) but best poster is not 2:3 (ratio 0.56) — placeholder until a real 2:3 poster exists",
+   "tries": 3,
    "since": 1794445987973,
-   "next": 1795730821716,
-   "tr": null,
+   "next": 1798579717059,
+   "tr": "Aşk ve Gurur",
    "candidates": []
   },
   "evli-cgowr": {
    "id": "evli-cgowr",
    "status": "review",
    "note": "score 0.5 < 4",
-   "tries": 5,
+   "tries": 6,
    "since": 1794500153767,
-   "next": 1797112471151,
+   "next": 1800566917059,
    "tr": null,
    "candidates": [
     {
@@ -78,15 +48,15 @@
      "score": 0.5
     },
     {
-     "name": "Evli ve Öfkeli",
-     "ref": "84838",
-     "year": 2015,
-     "score": 0.5
-    },
-    {
      "name": "Evli ve Çocuklu",
      "ref": "207944",
      "year": 2004,
+     "score": 0.5
+    },
+    {
+     "name": "Evli ve Öfkeli",
+     "ref": "84838",
+     "year": 2015,
      "score": 0.5
     }
    ]
@@ -94,11 +64,11 @@
   "aglama-anne-vstqr": {
    "id": "aglama-anne-vstqr",
    "status": "review",
-   "note": "identity confirmed (Ağlama Anne) but no real 2:3 poster found in TVmaze/TMDB (best ratio 0.59) — placeholder until one exists",
-   "tries": 2,
+   "note": "identity confirmed (Ağlama Anne) but best poster is not 2:3 (ratio 0.58) — placeholder until a real 2:3 poster exists",
+   "tries": 3,
    "since": 1794445301566,
-   "next": 1795730821716,
-   "tr": null,
+   "next": 1798579717059,
+   "tr": "Ağlama Anne",
    "candidates": []
   },
   "emirin-yolu-kqvts": {

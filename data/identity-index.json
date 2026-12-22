@@ -296,9 +296,9 @@
   },
   "yazin-hikayesi-vqstm": {
    "status": "unresolved",
-   "tries": 5,
-   "checked": 1794520465922,
-   "next": 1797112465922,
+   "tries": 6,
+   "checked": 1797974917059,
+   "next": 1800566917059,
    "reason": "no candidates",
    "cast": [
     "تانسيل أونغل",
@@ -450,9 +450,9 @@
   },
   "evli-cgowr": {
    "status": "unresolved",
-   "tries": 5,
-   "checked": 1794520471151,
-   "next": 1797112471151,
+   "tries": 6,
+   "checked": 1797974917059,
+   "next": 1800566917059,
    "reason": "score 0.5 < 4",
    "cast": [
     "إيدا إيجي",
@@ -472,9 +472,9 @@
     },
     {
      "src": "tmdb",
-     "ref": "84838",
-     "name": "Evli ve Öfkeli",
-     "premiered": 2015,
+     "ref": "207944",
+     "name": "Evli ve Çocuklu",
+     "premiered": 2004,
      "score": 0.5,
      "evidence": [
       "year-ok"
@@ -482,9 +482,9 @@
     },
     {
      "src": "tmdb",
-     "ref": "207944",
-     "name": "Evli ve Çocuklu",
-     "premiered": 2004,
+     "ref": "84838",
+     "name": "Evli ve Öfkeli",
+     "premiered": 2015,
      "score": 0.5,
      "evidence": [
       "year-ok"
@@ -739,6 +739,178 @@
     "eps:50~50"
    ],
    "at": 1794492129133
+  },
+  "kizilelma-vsrqm": {
+   "status": "confirmed",
+   "src": "tmdb",
+   "ref": "216964",
+   "imdb": "tt3588526",
+   "wikidata": null,
+   "original": "Kızılelma",
+   "year": 2014,
+   "ar": [
+    "مسلسل التفاحة الحمراء"
+   ],
+   "lat": [
+    "Kızılelma"
+   ],
+   "score": 4.8,
+   "evidence": [
+    "latin-exact:slug",
+    "year-ok",
+    "eps:28~19"
+   ],
+   "at": 1797974917059
+  },
+  "bir-gece-masali-qared": {
+   "status": "confirmed",
+   "src": "tmdb",
+   "ref": "261918",
+   "imdb": "tt33246682",
+   "wikidata": "Q130298596",
+   "original": "Bir Gece Masalı",
+   "year": 2024,
+   "ar": [
+    "مسلسل حكاية ليلة",
+    "حكاية ليلة",
+    "داستان یک شب"
+   ],
+   "lat": [
+    "Bir Gece Masalı",
+    "Ночная сказка",
+    "The Nightfall",
+    "Um Conto de Uma Noite (Um novo Começo)",
+    "Нічна казка",
+    "Bir Gece Masali",
+    "Racconto di una notte",
+    "Cuento de una noche",
+    "Egy éjszaka meséje",
+    "Nakties pasaka",
+    "Шехерезада",
+    "Bir Gece Masalı (dizi)"
+   ],
+   "score": 14,
+   "evidence": [
+    "ar-exact",
+    "wikidata-ar-exact",
+    "wikidata-id-agrees",
+    "latin-exact:slug",
+    "year-ok",
+    "eps:35~35"
+   ],
+   "at": 1797974917059
+  },
+  "yeni-hayat-vqsmn": {
+   "status": "confirmed",
+   "src": "tmdb",
+   "ref": "50532",
+   "imdb": "tt11896074",
+   "wikidata": "Q85856122",
+   "original": "Yeni Hayat",
+   "year": 2020,
+   "ar": [
+    "مسلسل حياة جديدة",
+    "حياة جديدة"
+   ],
+   "lat": [
+    "Yeni Hayat",
+    "Новая жизнь",
+    "Нове життя",
+    "Uma Nova Vida",
+    "แผนรักพิทักษ์หัวใจ",
+    "חיים חדשים",
+    "Vida Nueva"
+   ],
+   "score": 14,
+   "evidence": [
+    "ar-exact",
+    "wikidata-ar-exact",
+    "wikidata-id-agrees",
+    "latin-exact:slug",
+    "year-ok",
+    "eps:9~9"
+   ],
+   "at": 1797974917059
+  },
+  "benim-hayatim-vqmts": {
+   "status": "confirmed",
+   "src": "tmdb",
+   "ref": "137659",
+   "imdb": null,
+   "wikidata": null,
+   "original": "Benim Hayatım",
+   "year": 2021,
+   "ar": [
+    "مسلسل حياتي أنا",
+    "حياتي أنا"
+   ],
+   "lat": [
+    "Benim Hayatım",
+    "My Life",
+    "Моя жизнь"
+   ],
+   "score": 10,
+   "evidence": [
+    "ar-exact",
+    "latin-exact:slug",
+    "year-ok",
+    "eps:6~6"
+   ],
+   "at": 1797974917059
+  },
+  "ask-ve-gurur-kqvms": {
+   "status": "confirmed",
+   "src": "tmdb",
+   "ref": "49919",
+   "imdb": "tt8325356",
+   "wikidata": "Q119442923",
+   "original": "Aşk ve Gurur",
+   "year": 2017,
+   "ar": [
+    "مسلسل عشق و كبرياء"
+   ],
+   "lat": [
+    "Aşk ve Gurur",
+    "Love and Pride",
+    "Amor Y Orgullo",
+    "Любовь и гордость"
+   ],
+   "score": 6.3,
+   "evidence": [
+    "wikidata-id-agrees",
+    "latin-exact:slug",
+    "year-ok",
+    "eps:6~5"
+   ],
+   "at": 1797974917059
+  },
+  "aglama-anne-vstqr": {
+   "status": "confirmed",
+   "src": "tmdb",
+   "ref": "82941",
+   "imdb": "tt9060276",
+   "wikidata": null,
+   "original": "Ağlama Anne",
+   "year": 2018,
+   "ar": [
+    "مسلسل لا تبكي يا أمي"
+   ],
+   "lat": [
+    "Ağlama Anne",
+    "No Llores mamá",
+    "Aglama Anne",
+    "Μάνα μην Κλαις",
+    "ნუ ტირი, დედა",
+    "Не плачь, мама",
+    "No Llores Mama"
+   ],
+   "score": 6,
+   "evidence": [
+    "latin-exact:slug",
+    "year-ok",
+    "eps:13~13"
+   ],
+   "at": 1797974917059
   }
  },
  "aliases": {
@@ -782,6 +954,13 @@
   "عميلحب": "49933",
   "عليمشارفليل": "211714",
   "ماذالواحببتكثيرا": "228979",
-  "ماذالو": "228979"
+  "ماذالو": "228979",
+  "تفاحهحمراء": "216964",
+  "حكايهليله": "261918",
+  "داستانشب": "261918",
+  "حياهجديده": "50532",
+  "حياتيانا": "137659",
+  "عشقوكبرياء": "49919",
+  "لاتبكيياامي": "82941"
  }
 }
