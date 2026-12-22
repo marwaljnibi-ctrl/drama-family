@@ -5,7 +5,9 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { assess, portraitOk, PORTRAIT_MIN, PORTRAIT_MAX } from './lib/images.mjs';
-import { strictOk } from './lib/images.mjs';
+import { strictOk, showOk } from './lib/images.mjs';
+// ?v= عند استبدال بوستر بنفس اسم الملف، كي لا يعرض الجوال النسخة المحفوظة القديمة
+const shown = (r) => (r.v ? r.path + '?v=' + r.v : r.path);
 import { resolveIdentity, choosePoster, makeHttp, buildCatalog, catalogIndex, arKey, norm, slugVariants, dice } from './lib/identity.mjs';
 export { assess, portraitOk, PORTRAIT_MIN, PORTRAIT_MAX, norm, slugVariants, dice };
 
@@ -59,19 +61,29 @@ export async function pickPoster(show, { tmdbKey = process.env.TMDB_API_KEY, sha
   const base = { ...rec, conf: (b.evidence || []).includes('manual-override') ? 'manual' : 'identity', src: b.src, ref: b.ref, name: b.original, premiered: b.year, idscore: b.score, evidence: b.evidence };
   if (!poster) return { ident, rec: { ...base, status: 'review', note: 'identity confirmed (' + b.original + ') but no suitable vertical poster yet' } };
   // القاعدة الدائمة: لا يُعتمد بوستر إلا إن كان 2:3 حقيقيًا. غير ذلك = غلاف مؤقت + سجل مراجعة (تُعاد المحاولة لاحقًا بمصادر أخرى)، ولا قص ولا تمديد.
-  if (!strictOk(poster.a.w, poster.a.h)) return { ident, rec: { ...base, status: 'review', note: 'identity confirmed (' + b.original + ') but best poster is not 2:3 (ratio ' + (poster.a.w / poster.a.h).toFixed(2) + ') — placeholder until a real 2:3 poster exists' } };
+  if (!showOk(poster.a.w, poster.a.h)) return { ident, rec: { ...base, status: 'review', note: 'identity confirmed (' + b.original + ') but best poster is not 2:3 (ratio ' + (poster.a.w / poster.a.h).toFixed(2) + ') — placeholder until a real 2:3 poster exists' } };
   const { path } = await saveImages(show, { sharp, buf: poster.buf }, dry);
   return { ident, rec: { ...base, status: 'matched', url: poster.url, lang: poster.lang, w: poster.a.w, h: poster.a.h, sharp: poster.a.sharp, ent: poster.a.ent, score: poster.a.score, path, prev: show.img2 || show.img || null, ...(poster.a.reasons.includes('low-res') ? { lowres: true } : {}) } };
 }
 // يُستدعى من sync-qesset: كل مسلسل بلا قرار نهائي يمرّ بالمحرك عند استحقاقه؛ المعتمد لا يُعاد فحصه ولا يُستبدل (إلا بتصحيح يدوي مختلف في identity-overrides.json)
 export async function upgradePosters(shows, { max = 8, tmdbKey = process.env.TMDB_API_KEY } = {}) {
   let sharp = null; try { sharp = (await import('sharp')).default; } catch { return; }
-  const map = J(MAP, {}), idx = loadIndex(), ovr = J(OVR, {}), http = makeHttp(); let done = 0, dirty = false, catalog; const now = Date.now();
+  const map = J(MAP, {}), idx = loadIndex(), ovr = J(OVR, {}), http = makeHttp(); let done = 0, upgrades = 0, dirty = false, catalog; const now = Date.now();
   for (const s of shows) {
     { const i0 = idx.shows[s.id], r0 = map[s.id]; const tn = (i0 && i0.status === 'confirmed' && i0.original) || (r0 && r0.status === 'matched' && r0.name); if (tn) s.tr = tn; }   // الاسم التركي للبحث المحلي
     const r = map[s.id], ov = ovr[s.id] && ovr[s.id].tmdb ? ovr[s.id] : null; const forced = !!ov && !(r && r.status === 'matched' && String(r.ref) === String(ov.tmdb));
     if (r && r.status === 'matched' && !forced) {
-      if (portraitOk(r) && !s.img3 && existsSync(r.path)) s.img3 = r.path;
+      if (portraitOk(r) && !s.img3 && existsSync(r.path)) s.img3 = shown(r);
+      // معروض مؤقتًا (ليس 2:3): نعيد البحث دوريًا ونستبدله فقط عند تأكيد بوستر 2:3
+      if (strictOk(r.w, r.h) || r.conf === 'manual' || !r.path || now < (r.next || 0) || upgrades >= 3) continue;
+      upgrades++; dirty = true;
+      const tries = (r.tries || 0) + 1;
+      try {
+        const i1 = idx.shows[s.id], keep = existsSync(r.path) ? readFileSync(r.path) : null;
+        const { rec } = await pickPoster(withHints(s, ovr[s.id]), { sharp, tmdbKey, http, known: i1 && i1.status === 'confirmed' ? { ...i1 } : null, learned: idx.aliases[arKey(s.title)] || null, cast: i1?.cast || null, tries });
+        if (rec.status === 'matched' && strictOk(rec.w, rec.h)) { map[s.id] = { ...rec, v: now.toString(36) }; s.img3 = shown(map[s.id]); console.log('poster upgraded to 2:3', s.id); }
+        else { if (keep) writeFileSync(r.path, keep); map[s.id] = { ...r, tries, next: nextTry(tries, now) }; }
+      } catch (e) { map[s.id] = { ...r, next: now + 6 * 3600e3 }; console.log('poster upgrade error', s.id, String(e).slice(0, 80)); }
       continue;
     }
     if (!forced && r && now < (r.next || 0)) continue;
@@ -97,7 +109,7 @@ const isMain = A[1] && A[1].endsWith('poster-pick.mjs');
 if (isMain && has('--apply')) {
   const f = arg('--apply')?.endsWith('.json') ? arg('--apply') : 'data/shows.json'; const data = J(f, {}), map = J(MAP, {}); let n = 0;
   const idx0 = loadIndex();
-  for (const s of data.shows) { const r = map[s.id]; if (portraitOk(r) && existsSync(r.path)) { s.img3 = r.path; n++; } else if (r && r.status && r.status !== 'matched') delete s.img3;   /* قرار «غلاف مؤقت»: لا يبقى بوستر قديم غير 2:3 */ delete s.img4; const i0 = idx0.shows[s.id]; const tn = (i0 && i0.status === 'confirmed' && i0.original) || (r && r.status === 'matched' && r.name); if (tn) s.tr = tn; }   // s.tr = الاسم التركي المؤكَّد (للبحث المحلي فقط)
+  for (const s of data.shows) { const r = map[s.id]; if (portraitOk(r) && existsSync(r.path)) { s.img3 = shown(r); n++; } else if (r && r.status && r.status !== 'matched') delete s.img3;   /* قرار «غلاف مؤقت»: لا يبقى بوستر قديم غير 2:3 */ delete s.img4; const i0 = idx0.shows[s.id]; const tn = (i0 && i0.status === 'confirmed' && i0.original) || (r && r.status === 'matched' && r.name); if (tn) s.tr = tn; }   // s.tr = الاسم التركي المؤكَّد (للبحث المحلي فقط)
   writeFileSync(f, JSON.stringify(data)); console.log('applied img3 to', n, 'shows'); process.exit(0);
 }
 // node scripts/poster-pick.mjs --catalog  ← يعيد بناء فهرس المسلسلات التركية
@@ -143,7 +155,7 @@ if (isMain && has('--reratio')) {
 }
 // ---- مصدر إضافي بلا تخمين: التحقق من الهوية عبر سلسلة معرّفات (TVmaze externals → IMDb/TVDB → TMDB find) ----
 // القاعدة الدائمة للأتمتة: لا يُقبل بوستر في Dizi إلا إذا كان (1) لنفس المسلسل بدليل هوية، و(2) عموديًا 2:3 حقيقيًا (strictOk). غير ذلك = غلاف مؤقت + سجل في poster-review.
-export const IS_ACCEPTABLE = (a) => !!(a && a.ok !== false && strictOk(a.w, a.h));
+export const IS_ACCEPTABLE = (a) => !!(a && a.ok !== false && showOk(a.w, a.h));
 const yearOf = (v) => { const m = /([0-9]{4})/.exec(String(v || '')); return m ? +m[1] : null; };
 // هل نتيجة TMDB هي نفس مسلسلنا؟ التركي + السنة ±1 إلزاميان؛ وإن لم تأتِ عبر معرّف خارجي مؤكَّد (بحث بالاسم) يلزم تطابق الاسم تقريبًا تامًا.
 export function xrefIdentityOk(cur, hit, { viaId = true } = {}) {
@@ -156,7 +168,7 @@ export function xrefIdentityOk(cur, hit, { viaId = true } = {}) {
 // يُنزِل إلى «مراجعة + غلاف مؤقت» كل بوستر معتمد ليس 2:3 حقيقيًا بعد أن جُرّبت كل المصادر (xref). المطابقات اليدوية لا تُمس. الهوية تبقى محفوظة وتُعاد المحاولة لاحقًا بتباعد.
 export function demoteNonStrict(map, now = Date.now()) {
   const out = [];
-  for (const [id, r] of Object.entries(map)) { if (!r || r.status !== 'matched' || r.conf === 'manual' || strictOk(r.w, r.h) || !r.xref) continue;
+  for (const [id, r] of Object.entries(map)) { if (!r || r.status !== 'matched' || r.conf === 'manual' || showOk(r.w, r.h) || !r.xref) continue;
     const ratio = +(r.w / r.h).toFixed(2); out.push(id);
     map[id] = { ...r, status: 'review', note: 'identity confirmed (' + (r.name || id) + ') but no real 2:3 poster found in TVmaze/TMDB (best ratio ' + ratio + ') — placeholder until one exists', tries: (r.tries || 0) + 1, at: r.at || now, next: now + 14 * 864e5, was: { src: r.src, ref: r.ref, url: r.url, w: r.w, h: r.h, path: r.path } }; }
   return out;

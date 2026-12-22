@@ -61,3 +61,8 @@ test('apply: a show demoted to placeholder loses its old img3 (no stale non-2:3 
   const out = JSON.parse(readFileSync(join(dir, 'data/shows.json'), 'utf8')).shows;
   assert.equal(out[0].img3, 'data/posters/v3/a.webp'); assert.equal(out[1].img3, undefined); assert.equal(out[2].img3, 'x.webp', 'shows the engine has not decided on are left alone');
 });
+
+test('3:4 exception', async () => {
+  const { showOk } = await import('./lib/images.mjs');
+  assert.ok(showOk(780, 1040)); assert.ok(showOk(780, 1170)); assert.ok(!showOk(800, 1000)); assert.ok(!showOk(600, 326));
+});

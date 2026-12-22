@@ -4,6 +4,9 @@ export const PORTRAIT_MIN = 0.55, PORTRAIT_MAX = 0.9;
 // نسبة 2:3 المعتمدة في كل الواجهات: كل ما بين STRICT_MIN و STRICT_MAX يُعرض بإطار 2:3 بلا قص يُذكر (≤ ~4%). ما خرج عنها يُقبل فقط إن لم يوجد بديل ضمنها.
 export const RATIO = 2 / 3, STRICT_MIN = 0.62, STRICT_MAX = 0.72;
 export const strictOk = (w, h) => !!(w && h && w / h >= STRICT_MIN && w / h <= STRICT_MAX);
+// استثناء معتمد من صاحبة المشروع: بوستر رسمي حتى 3:4 يُعرض داخل إطار 2:3 (قص جانبي ~11%)، ويبقى البحث عن 2:3 مستمرًا
+export const SHOW_MAX = 0.76;
+export const showOk = (w, h) => !!(w && h && w / h >= STRICT_MIN && w / h <= SHOW_MAX);
 export const portraitOk = (r) => !!(r && r.status === 'matched' && r.w && r.h && r.w / r.h >= PORTRAIT_MIN && r.w / r.h <= PORTRAIT_MAX && r.path);
 
 // جودة الصورة: دقة، نسبة عمودية/أفقية، حدّة (انحراف معياري لمرشّح لابلاس)، وتعدد الألوان

@@ -171,7 +171,11 @@ async function main() {
   if (!FAST) {
     await localizePosters(shows);
     try { await (await import('./poster-pick.mjs')).upgradePosters(shows, { max: 8 }); } catch (e) { console.log('poster upgrade skipped:', String(e).slice(0, 80)); }
-  }   // بوستر عمودي أفضل: مرة واحدة لكل مسلسل جديد فقط (سجل في data/poster-map.json)
+  } else {
+    // مسلسل ظهر لأول مرة: نبحث عن بوستره فورًا دون انتظار مهمة الإثراء؛ فشلها لا يؤخّر نشر الحلقات
+    const fresh = shows.filter((s) => s.added === now);
+    if (fresh.length) try { await (await import('./poster-pick.mjs')).upgradePosters(fresh, { max: 3 }); } catch (e) { console.log('new-show poster skipped:', String(e).slice(0, 80)); }
+  }   // بوستر عمودي لكل مسلسل جديد (سجل في data/poster-map.json)
   // كتابة ذرية (ملف مؤقت ثم إعادة تسمية): لا يُترك JSON ناقص إن انقطع التشغيل أثناء الكتابة
   const dump = () => { const tmp = OUT + '.tmp'; writeFileSync(tmp, JSON.stringify({ updated: new Date(now).toISOString(), source: 'qesset.net', shows, latest })); renameSync(tmp, OUT); };
   if (FAST) {

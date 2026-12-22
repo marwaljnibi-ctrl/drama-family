@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-22T21:31:06.736Z",
- "count": 10,
+ "updated": "2026-12-22T21:42:19.516Z",
+ "count": 8,
  "items": {
   "kizilelma-vsrqm": {
    "id": "kizilelma-vsrqm",
    "status": "review",
-   "note": "identity confirmed (Kızılelma) but best poster is not 2:3 (ratio 0.75) — placeholder until a real 2:3 poster exists",
-   "tries": 3,
+   "note": "identity confirmed (Kızılelma) but no suitable vertical poster yet",
+   "tries": 4,
    "since": 1794482256198,
-   "next": 1798579717059,
+   "next": 1799185339061,
    "tr": "Kızılelma",
    "candidates": []
   },
@@ -98,26 +98,6 @@
    "tries": 3,
    "since": 1797465920037,
    "next": 1798070720037,
-   "tr": null,
-   "candidates": []
-  },
-  "susuz-yaz": {
-   "id": "susuz-yaz",
-   "status": "review",
-   "note": "no real 2:3 poster yet — placeholder",
-   "tries": 1,
-   "since": 1796190532411,
-   "next": 1799184226835,
-   "tr": null,
-   "candidates": []
-  },
-  "gunesli-gunler": {
-   "id": "gunesli-gunler",
-   "status": "review",
-   "note": "no real 2:3 poster yet — placeholder",
-   "tries": 1,
-   "since": 1797809688686,
-   "next": 1799184226835,
    "tr": null,
    "candidates": []
   }

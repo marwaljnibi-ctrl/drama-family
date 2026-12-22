@@ -1257,8 +1257,8 @@
   }
  },
  "kizilelma-vsrqm": {
-  "at": 1797974917066,
-  "tries": 3,
+  "at": 1797975738004,
+  "tries": 4,
   "conf": "identity",
   "src": "tmdb",
   "ref": "216964",
@@ -1271,8 +1271,8 @@
    "eps:28~19"
   ],
   "status": "review",
-  "note": "identity confirmed (Kızılelma) but best poster is not 2:3 (ratio 0.75) — placeholder until a real 2:3 poster exists",
-  "next": 1798579717059
+  "note": "identity confirmed (Kızılelma) but no suitable vertical poster yet",
+  "next": 1799185339061
  },
  "kara-dut-vqrsm": {
   "at": 1794482257463,
@@ -9082,11 +9082,10 @@
   "sharp": 71.26,
   "ent": 7.76,
   "score": 0.842,
-  "status": "review",
+  "status": "matched",
   "path": "data/posters/v3/a693ca6b3703.webp",
   "prev": "data/posters/v2/a693ca6b3703.webp",
-  "note": "no real 2:3 poster yet — placeholder",
-  "next": 1799184226835
+  "next": 0
  },
  "karakuyu": {
   "at": 1797550709936,
@@ -9122,10 +9121,9 @@
   "sharp": 64.83,
   "ent": 7.62,
   "score": 0.846,
-  "status": "review",
+  "status": "matched",
   "path": "data/posters/v3/072d41fff463.webp",
   "prev": "data/posters/v2/072d41fff463.webp",
-  "note": "no real 2:3 poster yet — placeholder",
-  "next": 1799184226835
+  "next": 0
  }
 }
