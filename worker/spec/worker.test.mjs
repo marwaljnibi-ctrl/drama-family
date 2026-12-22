@@ -5,6 +5,7 @@ import { DatabaseSync } from 'node:sqlite';
 import { readFileSync } from 'node:fs';
 import worker, { runCron } from '../src/index.js';
 import { parseLatestTail, epNum, detectNew, watchLink } from '../src/logic.js';
+import { runWatch } from '../src/watch.js';
 
 const mkDB = () => {
   const db = new DatabaseSync(':memory:'); db.exec(readFileSync(new URL('../schema.sql', import.meta.url), 'utf8'));
@@ -153,4 +154,19 @@ test('admin test message returns the provider message id; wa endpoints need admi
   assert.equal(r.status, 200); assert.equal(r.body.messageId, 'msg1'); assert.equal(UM.length, 1);
   assert.equal((await call(e, '/admin/wa/link', { key: 'bad', body: {} })).status, 401);
   assert.equal((await call(e, '/admin/wa/account', { key: 'adm-secret', body: { id: '!!' } })).status, 400);
+});
+
+test('watch: tells the owner only about episodes missing from the site for 12h, once; silent when healthy', async () => {
+  const { e } = await setup({ enable: false }); UM = [];
+  const h = (await e.DB.prepare('SELECT h FROM members').bind().first()).h;
+  await e.DB.prepare("INSERT INTO meta (k, v) VALUES ('owner', ?)").bind(h).run();
+  const sql = (env, s, ...a) => env.DB.prepare(s).bind(...a), sent = [];
+  const send = async (_e, phone, text) => { sent.push({ phone, text }); return { ok: true }; };
+  const source = async () => [{ id: 'x-episode-3' }, { id: 'ok-episode-1' }];
+  const go = (iso, site) => runWatch(e, { now: Date.parse(iso), site, sql, send, source });
+  assert.equal((await go('2026-01-01T05:00:00Z', ['ok-episode-1'])).skipped, 'not a slot');
+  await go('2026-01-01T04:00:00Z', ['ok-episode-1']); assert.equal(sent.length, 0);
+  await go('2026-01-01T16:00:00Z', ['ok-episode-1']); assert.equal(sent.length, 1); assert.match(sent[0].text, /x — حلقة 3/);
+  await go('2026-01-02T04:00:00Z', ['ok-episode-1']); assert.equal(sent.length, 1);
+  await go('2026-01-02T16:00:00Z', ['ok-episode-1', 'x-episode-3']); assert.equal(sent.length, 1);
 });

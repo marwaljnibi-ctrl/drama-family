@@ -3,6 +3,7 @@
 // - التخزين: D1 (متسق فورًا؛ KV غير مناسب لأن قراءاته قد تتأخر دقيقة فلا يُوقف الإلغاء الرسائل فورًا).
 // - الأعضاء مفاتيحهم SHA-256 لرابطهم الخاص (الرابط نفسه لا يُخزَّن). الإرسال: UnlimitedMessaging REST. الأسرار في Cloudflare Secrets. الإرسال معطّل افتراضيًا.
 import { handleAccounts } from './accounts.js';
+import { runWatch } from './watch.js';
 import { E164, sha, newToken, parseLatestTail, epNum, detectNew, messageText, watchLink, validShowId } from './logic.js';
 
 const UMB = 'https://api.unlimitedmessaging.app', UM = UMB + '/message';
@@ -43,18 +44,20 @@ async function fetchLatest(env) {
 
 // ===== الجدولة: اكتشاف ثم إرسال =====
 export async function runCron(env, now = Date.now()) {
-  const latest = await fetchLatest(env);
+  const latest = await fetchLatest(env).catch(() => null);
+  // فحص الخلل مرتين يوميًا (لصاحبة الموقع فقط)؛ لا يعطّل تنبيهات المشتركين إن فشل
+  await runWatch(env, { site: latest && latest.map((x) => x.epId), now, sql, send: sendWA }).catch((e) => console.warn('watch failed', e.message));
   if (!latest || !latest.length) return { skipped: 'no latest' };
   let meta = await getMeta(env);
   if (!meta) { meta = { startedAt: now, enabled: false, seen: latest.map((x) => x.epId) }; await putMeta(env, meta); return { baseline: meta.seen.length }; }   // أول تشغيل: نقطة البداية، بلا أي رسالة
   const { fresh, seen } = detectNew(latest, meta.seen);
   if (fresh.length) {
-    meta.seen = seen; await putMeta(env, meta);
     if (meta.enabled) for (const ep of fresh) {
       // الإدراج في الطابور فقط لمن وافق صراحة واشترك بهذا المسلسل ولم تُرسل له هذه الحلقة من قبل
       await sql(env, `INSERT INTO outbox (h, ep_id, show_id, created) SELECT m.h, ?1, ?2, ?3 FROM members m JOIN subs s ON s.h = m.h
         WHERE s.show_id = ?2 AND m.consent_at IS NOT NULL AND NOT EXISTS (SELECT 1 FROM sent x WHERE x.h = m.h AND x.ep_id = ?1) ON CONFLICT DO NOTHING`, ep.epId, ep.showId, now).run();
     }
+    meta.seen = seen; await putMeta(env, meta);
   }
   await sql(env, 'DELETE FROM outbox WHERE created < ?', now - 6 * 3600 * 1000).run();
   return { fresh: fresh.length, sent: await processOutbox(env, now) };
@@ -75,6 +78,7 @@ async function processOutbox(env, now) {
     const res = await sendWA(env, o.phone, messageText({ title: o.title, n: epNum(o.ep_id), link: watchLink(env.DIZI_URL, o.show_id, o.ep_id) }));
     if (res.ok) { await sql(env, 'DELETE FROM outbox WHERE h = ? AND ep_id = ?', o.h, o.ep_id).run(); sent++; }
     else {   // فشل الإرسال: نفكّ الحجز ونعيد المحاولة حتى 3 مرات
+      await sql(env, "INSERT INTO meta (k, v) VALUES ('lastfail', ?) ON CONFLICT(k) DO UPDATE SET v=excluded.v", JSON.stringify({ at: now, status: res.status })).run();
       await sql(env, 'DELETE FROM sent WHERE h = ? AND ep_id = ?', o.h, o.ep_id).run();
       if (o.tries + 1 >= 3) await sql(env, 'DELETE FROM outbox WHERE h = ? AND ep_id = ?', o.h, o.ep_id).run();
       else await sql(env, 'UPDATE outbox SET tries = tries + 1 WHERE h = ? AND ep_id = ?', o.h, o.ep_id).run();
