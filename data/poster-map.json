@@ -8061,12 +8061,12 @@
   }
  },
  "emirin-yolu-kqvts": {
-  "at": 1794520471153,
-  "tries": 5,
+  "at": 1797992493621,
+  "tries": 6,
   "status": "unmatched",
   "note": "no candidates",
   "cands": [],
-  "next": 1797112503564
+  "next": 1800584480962
  },
  "bas-belasi-hqtmv": {
   "at": 1794445337569,
@@ -8218,41 +8218,23 @@
   "bg": null
  },
  "kizlarim-icin-hqtmv": {
-  "at": 1794446045335,
-  "tries": 2,
-  "q": "kizlarim icin",
-  "conf": "high",
-  "src": "tvmaze",
-  "ref": "33511",
+  "at": 1797992523348,
+  "tries": 3,
+  "conf": "identity",
+  "src": "tmdb",
+  "ref": "77564",
   "name": "Kızlarım İçin",
-  "premiered": "2017",
-  "url": "https://static.tvmaze.com/uploads/images/original_untouched/136/341898.jpg",
-  "w": 897,
-  "h": 1080,
-  "sharp": 91.22,
-  "ent": 6.61,
-  "score": 0.836,
+  "premiered": 2017,
+  "idscore": 10,
+  "evidence": [
+   "ar-exact",
+   "latin-exact:slug",
+   "year-ok",
+   "eps:13~13"
+  ],
   "status": "review",
-  "path": "data/posters/v3/d9b372e2364c.webp",
-  "prev": "data/posters/v2/d9b372e2364c.webp",
-  "bg": {
-   "path": "data/posters/v4/d9b372e2364c.webp",
-   "w": 1000,
-   "url": "https://static.tvmaze.com/uploads/images/original_untouched/220/550470.jpg"
-  },
-  "rerated": 1794500144278,
-  "xref": 1794520449131,
-  "xrefNote": "no 2:3 poster on tmdb:77564",
-  "note": "identity confirmed (Kızlarım İçin) but no real 2:3 poster found in TVmaze/TMDB (best ratio 0.83) — placeholder until one exists",
-  "next": 1795730821716,
-  "was": {
-   "src": "tvmaze",
-   "ref": "33511",
-   "url": "https://static.tvmaze.com/uploads/images/original_untouched/136/341898.jpg",
-   "w": 897,
-   "h": 1080,
-   "path": "data/posters/v3/d9b372e2364c.webp"
-  }
+  "note": "identity confirmed (Kızlarım İçin) but no suitable vertical poster yet",
+  "next": 1798597280962
  },
  "hwhfc-mzqtn": {
   "at": 1794482467174,
@@ -9068,24 +9050,32 @@
   "prev": "data/posters/v2/8d132acbdb3d.webp"
  },
  "susuz-yaz": {
-  "at": 1796190532411,
-  "tries": 1,
-  "q": "susuz yaz",
-  "conf": "high",
+  "at": 1797992489667,
+  "tries": 2,
+  "conf": "identity",
   "src": "tmdb",
   "ref": "340591",
   "name": "Susuz Yaz",
-  "premiered": "2026",
-  "url": "https://image.tmdb.org/t/p/w780/6CVXeusEugERaytHpoV2ffgcnHO.jpg",
-  "w": 780,
-  "h": 1032,
-  "sharp": 71.26,
-  "ent": 7.76,
-  "score": 0.842,
+  "premiered": 2026,
+  "idscore": 11,
+  "evidence": [
+   "ar-exact",
+   "wikidata-id-agrees",
+   "latin-exact:slug",
+   "year-ok",
+   "eps:4~4"
+  ],
   "status": "matched",
+  "url": "https://image.tmdb.org/t/p/w780/mQoYUNExUvNPfDb5c7tNsBRPBdH.jpg",
+  "lang": null,
+  "w": 780,
+  "h": 1170,
+  "sharp": 75.98,
+  "ent": 7.33,
+  "score": 0.897,
   "path": "data/posters/v3/a693ca6b3703.webp",
   "prev": "data/posters/v2/a693ca6b3703.webp",
-  "next": 0
+  "v": "mxziataa"
  },
  "karakuyu": {
   "at": 1797550709936,
@@ -9107,23 +9097,29 @@
   "prev": "data/posters/v2/0175156e61ac.webp"
  },
  "gunesli-gunler": {
-  "at": 1797809688686,
-  "tries": 1,
-  "q": "gunesli gunler",
-  "conf": "high",
+  "at": 1797992480963,
+  "tries": 2,
+  "conf": "identity",
   "src": "tmdb",
   "ref": "345187",
   "name": "Güneşli Günler",
-  "premiered": "2026",
-  "url": "https://image.tmdb.org/t/p/w780/zi6tWSAFXhrcEaFRZ5IhrwAqguc.jpg",
-  "w": 780,
-  "h": 1040,
-  "sharp": 64.83,
-  "ent": 7.62,
-  "score": 0.846,
+  "premiered": 2026,
+  "idscore": 8.5,
+  "evidence": [
+   "ar-exact",
+   "latin-exact:slug",
+   "year-ok"
+  ],
   "status": "matched",
+  "url": "https://image.tmdb.org/t/p/w780/rTGDE0yyNtrThxStJjT8xd9h8Tp.jpg",
+  "lang": "tr",
+  "w": 780,
+  "h": 1170,
+  "sharp": 61.88,
+  "ent": 7.46,
+  "score": 0.9,
   "path": "data/posters/v3/072d41fff463.webp",
   "prev": "data/posters/v2/072d41fff463.webp",
-  "next": 0
+  "v": "mxziataa"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:42:19.516Z",
+ "updated": "2026-12-23T02:22:07.575Z",
  "count": 8,
  "items": {
   "kizilelma-vsrqm": {
@@ -75,20 +75,20 @@
    "id": "emirin-yolu-kqvts",
    "status": "unmatched",
    "note": "no candidates",
-   "tries": 5,
+   "tries": 6,
    "since": 1794500158938,
-   "next": 1797112503564,
+   "next": 1800584480962,
    "tr": null,
    "candidates": []
   },
   "kizlarim-icin-hqtmv": {
    "id": "kizlarim-icin-hqtmv",
    "status": "review",
-   "note": "identity confirmed (Kızlarım İçin) but no real 2:3 poster found in TVmaze/TMDB (best ratio 0.83) — placeholder until one exists",
-   "tries": 2,
+   "note": "identity confirmed (Kızlarım İçin) but no suitable vertical poster yet",
+   "tries": 3,
    "since": 1794446045335,
-   "next": 1795730821716,
-   "tr": null,
+   "next": 1798597280962,
+   "tr": "Kızlarım İçin",
    "candidates": []
   },
   "khaen-kvnts": {

@@ -666,9 +666,9 @@
   },
   "emirin-yolu-kqvts": {
    "status": "unresolved",
-   "tries": 5,
-   "checked": 1794520503564,
-   "next": 1797112503564,
+   "tries": 6,
+   "checked": 1797992480962,
+   "next": 1800584480962,
    "reason": "no candidates",
    "cast": [
     "جيداء آتش",
@@ -911,6 +911,33 @@
     "eps:13~13"
    ],
    "at": 1797974917059
+  },
+  "kizlarim-icin-hqtmv": {
+   "status": "confirmed",
+   "src": "tmdb",
+   "ref": "77564",
+   "imdb": "tt7703992",
+   "wikidata": null,
+   "original": "Kızlarım İçin",
+   "year": 2017,
+   "ar": [
+    "مسلسل من أجل بناتي",
+    "من أجل بناتي"
+   ],
+   "lat": [
+    "Kızlarım İçin",
+    "Kizlarim Icin",
+    "Conflictos De Familia",
+    "Ради дочерей"
+   ],
+   "score": 10,
+   "evidence": [
+    "ar-exact",
+    "latin-exact:slug",
+    "year-ok",
+    "eps:13~13"
+   ],
+   "at": 1797992480962
   }
  },
  "aliases": {
@@ -961,6 +988,7 @@
   "حياهجديده": "50532",
   "حياتيانا": "137659",
   "عشقوكبرياء": "49919",
-  "لاتبكيياامي": "82941"
+  "لاتبكيياامي": "82941",
+  "مناجلبناتي": "77564"
  }
 }
