@@ -938,6 +938,51 @@
     "eps:13~13"
    ],
    "at": 1797992480962
+  },
+  "khaen-kvnts": {
+   "status": "confirmed",
+   "src": "tmdb",
+   "ref": "110562",
+   "imdb": "tt12879200",
+   "wikidata": "Q100200874",
+   "original": "Sadakatsiz",
+   "year": 2020,
+   "ar": [
+    "مسلسل الخائن",
+    "الخائن",
+    "الخائن مدبلج",
+    "عديم الوفاء",
+    "الخائن (عديم الوفاء)",
+    "Sadakatsiz",
+    "A Woman Scorned",
+    "الخائن (A Woman Scorned)"
+   ],
+   "lat": [
+    "Sadakatsiz",
+    "A Woman Scorned",
+    "Неверный",
+    "Infiel",
+    "Elárulva",
+    "Nevjera",
+    "ღალატი",
+    "Iludida",
+    "Άπιστος",
+    "Infidelul",
+    "Traicionada",
+    "La vengeance d'une femme",
+    "Невірний",
+    "נבגדת"
+   ],
+   "score": 14,
+   "evidence": [
+    "ar-exact",
+    "wikidata-ar-exact",
+    "wikidata-id-agrees",
+    "latin-exact:file",
+    "year-ok",
+    "eps:60~60"
+   ],
+   "at": 1798071756038
   }
  },
  "aliases": {
@@ -989,6 +1034,10 @@
   "حياتيانا": "137659",
   "عشقوكبرياء": "49919",
   "لاتبكيياامي": "82941",
-  "مناجلبناتي": "77564"
+  "مناجلبناتي": "77564",
+  "خاين": "110562",
+  "خاينمدبلج": "110562",
+  "عديموفاء": "110562",
+  "خاينعديموفاء": "110562"
  }
 }

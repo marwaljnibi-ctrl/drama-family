@@ -9024,11 +9024,32 @@
   "bg": null
  },
  "khaen-kvnts": {
-  "at": 1797465920037,
-  "tries": 3,
-  "status": "unmatched",
-  "note": "no Turkish-name match for khaen-kvnts",
-  "next": 1798070720037
+  "at": 1798071756043,
+  "tries": 4,
+  "conf": "identity",
+  "src": "tmdb",
+  "ref": "110562",
+  "name": "Sadakatsiz",
+  "premiered": 2020,
+  "idscore": 14,
+  "evidence": [
+   "ar-exact",
+   "wikidata-ar-exact",
+   "wikidata-id-agrees",
+   "latin-exact:file",
+   "year-ok",
+   "eps:60~60"
+  ],
+  "status": "matched",
+  "url": "https://image.tmdb.org/t/p/w780/cTUcFAI4IcFVGbQkvkA91DU5CCP.jpg",
+  "lang": null,
+  "w": 780,
+  "h": 1170,
+  "sharp": 74.86,
+  "ent": 7.1,
+  "score": 0.893,
+  "path": "data/posters/v3/a44575873b04.webp",
+  "prev": "data/posters/v2/a44575873b04.webp"
  },
  "afili-ask-nqvhd": {
   "at": 1796190531149,

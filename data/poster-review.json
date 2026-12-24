@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T02:22:07.575Z",
- "count": 8,
+ "updated": "2026-12-24T00:22:43.559Z",
+ "count": 7,
  "items": {
   "kizilelma-vsrqm": {
    "id": "kizilelma-vsrqm",
@@ -89,16 +89,6 @@
    "since": 1794446045335,
    "next": 1798597280962,
    "tr": "Kızlarım İçin",
-   "candidates": []
-  },
-  "khaen-kvnts": {
-   "id": "khaen-kvnts",
-   "status": "unmatched",
-   "note": "no Turkish-name match for khaen-kvnts",
-   "tries": 3,
-   "since": 1797465920037,
-   "next": 1798070720037,
-   "tr": null,
    "candidates": []
   }
  }
